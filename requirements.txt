@@ -1,0 +1,12 @@
+# USB Device Monitor — Python Requirements
+# Install with:  pip install -r requirements.txt
+
+# Windows USB monitoring
+wmi
+pywin32
+
+# Toast notifications on client (optional — client runs without it)
+win10toast
+
+# Build executables
+pyinstaller
